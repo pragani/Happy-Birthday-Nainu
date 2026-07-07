@@ -1,0 +1,151 @@
+/* ===================================
+           RESPONSIVE DESIGN
+=================================== */
+
+@media (max-width:1200px){
+
+.hero-content{
+width:90%;
+padding:40px;
+}
+
+#mainTitle{
+font-size:80px;
+}
+
+section h2{
+font-size:48px;
+}
+
+.timeline-container{
+flex-direction:column;
+align-items:center;
+}
+
+}
+
+@media (max-width:992px){
+
+.gallery-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.book{
+width:95%;
+}
+
+.hero-content h2{
+font-size:34px;
+}
+
+.subtitle{
+font-size:18px;
+}
+
+}
+
+@media (max-width:768px){
+
+#mainTitle{
+font-size:60px;
+}
+
+.hero-content{
+padding:25px;
+}
+
+.hero-content h3{
+font-size:18px;
+}
+
+.subtitle{
+font-size:16px;
+line-height:1.8;
+}
+
+.gallery-grid{
+grid-template-columns:1fr;
+}
+
+.timeline-card{
+width:100%;
+}
+
+.gift-grid{
+gap:20px;
+}
+
+.gift{
+transform:scale(.8);
+}
+
+.book h2{
+font-size:30px;
+}
+
+.book p{
+font-size:18px;
+}
+
+#gameArea{
+height:400px;
+}
+
+#ending h1{
+font-size:55px;
+}
+
+#ending h2{
+font-size:34px;
+}
+
+#finalOverlay h1{
+font-size:55px;
+}
+
+#finalOverlay h2{
+font-size:34px;
+}
+
+#finalOverlay p{
+font-size:18px;
+}
+
+}
+
+@media (max-width:480px){
+
+#mainTitle{
+font-size:48px;
+}
+
+.hero-content{
+padding:20px;
+}
+
+button{
+width:100%;
+font-size:18px;
+padding:16px;
+}
+
+section{
+padding:70px 20px;
+}
+
+.moon{
+width:80px;
+height:80px;
+right:20px;
+top:20px;
+}
+
+.loader-content h1{
+font-size:24px;
+}
+
+.loading-bar{
+width:250px;
+}
+
+}

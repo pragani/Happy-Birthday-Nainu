@@ -1,0 +1,411 @@
+/* ===========================================
+            PREMIUM 3D CAKE
+=========================================== */
+
+#cake{
+text-align:center;
+padding:120px 20px;
+}
+
+.cake3d{
+
+position:relative;
+width:320px;
+height:360px;
+margin:auto;
+
+animation:floatCake 4s ease-in-out infinite;
+
+}
+
+/* Plate */
+
+.plate{
+
+position:absolute;
+
+bottom:0;
+
+left:50%;
+
+transform:translateX(-50%);
+
+width:340px;
+height:18px;
+
+background:#ddd;
+
+border-radius:50px;
+
+box-shadow:
+
+0 8px 25px rgba(0,0,0,.4);
+
+}
+
+/* Layers */
+
+.layer{
+
+position:absolute;
+
+left:50%;
+
+transform:translateX(-50%);
+
+border-radius:15px;
+
+box-shadow:
+
+inset 0 -8px rgba(0,0,0,.08);
+
+}
+
+.layer-bottom{
+
+bottom:18px;
+
+width:280px;
+height:90px;
+
+background:#ff9ecf;
+
+}
+
+.layer-middle{
+
+bottom:100px;
+
+width:240px;
+height:80px;
+
+background:#ff7fb7;
+
+}
+
+.layer-top{
+
+bottom:175px;
+
+width:200px;
+height:70px;
+
+background:#ff5fa5;
+
+}
+
+/* Icing */
+
+.icing{
+
+position:absolute;
+
+bottom:225px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+width:210px;
+height:22px;
+
+background:white;
+
+border-radius:20px;
+
+}
+
+/* Chocolate Drips */
+
+.drips{
+
+position:absolute;
+
+bottom:210px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+width:200px;
+height:35px;
+
+background:#fff;
+
+clip-path:polygon(
+0 0,
+100% 0,
+100% 35%,
+90% 80%,
+75% 40%,
+60% 95%,
+45% 45%,
+30% 85%,
+15% 50%,
+0 90%
+);
+
+}
+
+/* Candles */
+
+.candles{
+
+position:absolute;
+
+bottom:245px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+display:flex;
+
+gap:18px;
+
+}
+
+.candle{
+
+width:12px;
+height:55px;
+
+background:
+
+repeating-linear-gradient(
+
+45deg,
+
+#fff,
+
+#fff 5px,
+
+#ff66aa 5px,
+
+#ff66aa 10px
+
+);
+
+border-radius:6px;
+
+position:relative;
+
+}
+
+/* Flames */
+
+.flame{
+
+position:absolute;
+
+top:-18px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+width:12px;
+height:18px;
+
+background:gold;
+
+border-radius:50% 50% 50% 50%;
+
+opacity:0;
+
+box-shadow:
+
+0 0 10px yellow,
+
+0 0 25px orange,
+
+0 0 40px red;
+
+}
+
+/* Burning */
+
+.burn{
+
+opacity:1;
+
+animation:
+
+flicker .15s infinite alternate;
+
+}
+
+/* Smoke */
+
+.smoke{
+
+background:#ddd;
+
+box-shadow:none;
+
+border-radius:50%;
+
+animation:
+
+smoke 1s forwards;
+
+}
+
+/* Birthday Wish */
+
+#birthdayWish{
+
+margin-top:40px;
+
+font-size:24px;
+
+line-height:2;
+
+max-width:700px;
+
+margin-left:auto;
+margin-right:auto;
+
+animation:fadeIn 2s;
+
+}
+
+/* Confetti */
+
+.confetti{
+
+position:fixed;
+
+top:-20px;
+
+width:12px;
+height:12px;
+
+animation:confettiFall linear forwards;
+
+}
+
+/* Firework Particle */
+
+.particle{
+
+position:fixed;
+
+width:8px;
+height:8px;
+
+border-radius:50%;
+
+}
+
+/* Floating */
+
+@keyframes floatCake{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* Flame */
+
+@keyframes flicker{
+
+0%{
+
+transform:
+
+translateX(-50%)
+
+scale(1);
+
+}
+
+100%{
+
+transform:
+
+translateX(-50%)
+
+scale(1.2)
+
+rotate(-5deg);
+
+}
+
+}
+
+/* Smoke */
+
+@keyframes smoke{
+
+0%{
+
+opacity:1;
+
+transform:
+
+translateX(-50%)
+
+translateY(0)
+
+scale(1);
+
+}
+
+100%{
+
+opacity:0;
+
+transform:
+
+translateX(-50%)
+
+translateY(-50px)
+
+scale(2);
+
+}
+
+}
+
+/* Confetti */
+
+@keyframes confettiFall{
+
+0%{
+
+transform:
+
+translateY(-50px)
+
+rotate(0);
+
+}
+
+100%{
+
+transform:
+
+translateY(110vh)
+
+rotate(720deg);
+
+}
+
+}
